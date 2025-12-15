@@ -1,100 +1,176 @@
 {
   "Retail / Trade (FMCG)": {
     "Revenue": [
-      "Shop sales",
-      "Field sales",
-      "Discounts given",
-      "Sales promotions (deduction)",
-      "Other income"
+      "Shop Sales",
+      "Field Sales",
+      "Other Income"
     ],
     "Cost_Of_Sales": [
-      "Purchases of inventory",
-      "Freight and logistics (inbound)",
-      "Packaging materials",
-      "Cost of goods sold (empties)",
-      "Inventory adjustments / write-offs"
+      "Purchases of Inventory",
+      "Freight and Logistics (Inbound)",
+      "Packaging Materials",
+      "Cost of Goods Sold (Empties)",
+      "Inventory Adjustments / Write-Offs"
     ],
-    "Payroll_Expenses": [
-      "Salary expense",
-      "Casual labour expense",
-      "Staff meals",
-      "Allowances"
+    "Operating_Expenses": [
+      "Salaries and Wages",
+      "Staff Welfare and Training",
+      "Statutory Contributions (NSSF, Pension - Employer Portion)",
+      "Rental Expenses",
+      "Electricity Expense",
+      "Water Expense",
+      "Fuel Expense",
+      "Transport Expenses (Outbound / Delivery)",
+      "Advertising and Marketing",
+      "Travel Expenses",
+      "Office Expenses",
+      "Stationery and Printing",
+      "Communication (Data, Phones)",
+      "Security Expenses",
+      "Licenses / Taxes (Operating)",
+      "Bank Charges and Card Fees",
+      "General Insurance",
+      "Maintenance and Repairs (General)",
+      "Vehicle Repairs",
+      "Depreciation Expense",
+      "Audit and Professional Fees",
+      "Sales Promotions (Deduction)",
+      "Discounts Given",
+      "Other Expenses"
     ],
-    "Operating_And_Admin_Costs": [
-      "Rental expenses",
-      "Electricity expense",
-      "Water expense",
-      "Fuel expense",
-      "Transport expenses (outbound / delivery)",
-      "Advertising and marketing",
-      "Travel expenses",
-      "Office expenses",
-      "Stationery and printing",
-      "Communication (data, phones)",
-      "Security expenses",
-      "Lincences / taxes (operating)",
-      "Bank charges and card fees",
-      "General insurance",
-      "Other expenses"
+    "Finance_Charges": [
+      "Interest Expense on Loans",
+      "Other Financing Fees"
     ],
-    "Maintenance_And_Fixed_Costs": [
-      "Maintenance and repairs (general)",
-      "Vehicle repairs",
-      "Depreciation expense"
+    "Tax": [
+      "Corporate Tax Expense",
+      "Other Statutory Levies"
     ]
   },
+
   "Education": {
     "Revenue": [
-      "Tuition fees",
-      "Tuition development fund",
-      "Uniform sales",
-      "Admission fees",
-      "Registration fees",
-      "Grants and subsidies",
-      "Facility rental income",
-      "Other income"
+      "Tuition Fees",
+      "Tuition Development Fund",
+      "Uniform Sales",
+      "Admission Fees",
+      "Registration Fees",
+      "Grants and Subsidies",
+      "Facility Rental Income",
+      "Other Income"
     ],
     "Cost_Of_Sales": [
-      "Feeding costs (direct food supplies)",
-      "Uniform (cost of goods sold)",
-      "Student transportation costs (direct)",
-      "Direct material costs (e.g., specific lab materials)"
+      "Feeding Costs (Direct Food Supplies)",
+      "Uniforms (Cost of Goods Sold)",
+      "Student Transportation Costs (Direct)",
+      "Direct Material Costs (e.g., Lab Materials)"
     ],
-    "Staff_And_Admin_Costs": [
-      "Salaries and wages (teaching)",
-      "Salaries and wages (non-teaching)",
-      "Teacher's allowances",
-      "Statutory contributions (NSSF, pension - employer portion)",
-      "Advertisements and marketing",
-      "Bank charges and fees",
-      "Audit fees and professional services",
-      "Board and management meeting expense",
-      "General administration expenses",
-      "Welfare and staff training",
-      "Miscellaneous expenses"
+    "Operating_Expenses": [
+      "Salaries and Wages (Teaching)",
+      "Salaries and Wages (Non-Teaching)",
+      "Teachers’ Allowances",
+      "Statutory Contributions (NSSF, Pension - Employer Portion)",
+      "Welfare and Staff Training",
+      "Rent (School Premises)",
+      "Teachers’ Housing (Staff Accommodation)",
+      "Property Taxes and Licenses",
+      "Water and Sewage Expense",
+      "Electricity Expense",
+      "Fuel for Heating and Cooking (Firewood, Charcoal, Gas)",
+      "Cleaning and Sanitation Supplies",
+      "Security Services",
+      "Stationery and Office Supplies",
+      "Books and Learning Materials",
+      "Examination Costs",
+      "Co-Curricular Activities Costs",
+      "Graduation Costs",
+      "Repairs and Maintenance (Buildings and Grounds)",
+      "Repairs and Maintenance (Equipment and Vehicles)",
+      "IT / Software Subscriptions and Licenses",
+      "First Aid and Medical Supplies",
+      "Printer / Copier Lease and Maintenance",
+      "Advertisements and Marketing",
+      "Bank Charges and Fees",
+      "Audit Fees and Professional Services",
+      "Board and Management Meeting Expenses",
+      "General Administration Expenses",
+      "Miscellaneous Expenses"
     ],
-    "Operations_And_Facilities": [
-      "Rent (school premises)",
-      "Teacher's rent houses (staff accommodation)",
-      "Property taxes and licenses",
-      "Water and sewage expense",
-      "Electricity expense",
-      "Fuel for heating and cooking (firewood, charcoal, gas)",
-      "Cleaning and sanitation supplies",
-      "Security services"
+    "Finance_Charges": [
+      "Interest Expense on Loans",
+      "Other Financing Fees"
     ],
-    "Academic_And_Maintenance": [
-      "Stationery and office supplies",
-      "Books and learning materials",
-      "Examination costs",
-      "Co-curricular activities costs",
-      "Graduation costs",
-      "Repairs & maintenance (buildings and grounds)",
-      "Repairs & maintenance (equipment and vehicles)",
-      "IT/Software subscriptions and licenses",
-      "First aid and medical supplies",
-      "Printer/copier lease & maintenance",
-      "Depreciation (building & equipment)"
+    "Tax": [
+      "Corporate Tax Expense",
+      "Other Statutory Levies"
+    ]
+  },
+
+  "Hospitality": {
+    "Revenue": [
+      "Accommodation",
+      "Catering",
+      "Confectionery",
+      "Restaurant Sales",
+      "Sales Revenue",
+      "Cash Sales",
+      "Debtors Recoveries",
+      "The Spot Hotel",
+      "Sales Point 1",
+      "Guest House",
+      "Save the Children (Contract Income)"
+    ],
+    "Cost_Of_Sales": [
+      "Catering Requirements",
+      "Cost of Groceries / Purchases",
+      "Packing Materials",
+      "Opening Stock",
+      "Purchases",
+      "Closing Stock",
+      "Meat Supplies",
+      "Groceries",
+      "Dairy Products",
+      "Fruits and Vegetables",
+      "Beverages",
+      "Packaging"
+    ],
+    "Operating_Expenses": [
+      "Salaries",
+      "Salaries and Allowances",
+      "Personal Drawings",
+      "Staff Meals",
+      "Staff Welfare",
+      "Allowances",
+      "Electricity",
+      "Water",
+      "Fuel",
+      "Gas",
+      "Charcoal",
+      "Utilities",
+      "Security",
+      "Security / Cleaner",
+      "Hotel Detergents",
+      "Cleaning Materials",
+      "Cleaning",
+      "Home Maintenance",
+      "Maintenance, Repairs and Equipment",
+      "Transport",
+      "Rent",
+      "Trading License",
+      "TV (Zuku) and DSTV",
+      "Rubbish Collection",
+      "WiFi / Internet",
+      "Telephone",
+      "Stationery",
+      "Bar Expenses",
+      "Discounts / Complimentaries / Promotions",
+      "House Complimentaries"
+    ],
+    "Finance_Charges": [],
+    "Tax": [
+      "Taxes",
+      "URA (PAYE, VAT, IT, WHT)",
+      "VAT 18%"
     ]
   }
 }
